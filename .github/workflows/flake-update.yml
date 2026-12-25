@@ -1,8 +1,6 @@
 name: Weekly Flake Update
 
 on:
-  schedule:
-    - cron: '23 1 * * 5'  # Every Friday at 01:23 UTC
   workflow_dispatch:
 
 concurrency:
